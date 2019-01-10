@@ -1,3 +1,2 @@
-Welcome to the birds wiki!
-
-Here I am practicing my php, creating a website on Australian Birds
+Welcome to the birds wiki!  
+This Wiki goes through my progress of my website on Australian Birds.
